@@ -2,7 +2,7 @@ import tkinter
 from tkinter import messagebox
 
 ADMIN_USERNAME = "raghad"
-ADMIN_PASSWORD = "123"
+ADMIN_PASSWORD = "0000"
 
 
 def open_admin():
