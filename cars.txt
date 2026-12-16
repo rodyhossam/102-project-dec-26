@@ -1,0 +1,50 @@
+ABC123,Toyota Camry,Red
+XYZ789,Honda Civic,Blue
+DEF456,Ford Mustang,Black
+GHI101,BMW M3,White
+JKL202,Mercedes C200,Silver
+MNO303,Audi A4,Gray
+PQR404,Nissan Altima,Green
+STU505,Hyundai Elantra,Yellow
+VWX606,Kia Sportage,Orange
+YZA707,Chevrolet Malibu,Brown
+BBB111,Toyota Corolla,White
+CCC222,Honda Accord,Black
+DDD333,Ford F-150,Red
+EEE444,BMW X5,Blue
+FFF555,Mercedes GLE,Silver
+GGG666,Audi Q7,Gray
+HHH777,Nissan Sentra,Green
+III888,Hyundai Tucson,White
+JJJ999,Kia Soul,Yellow
+KKK000,Mazda CX-5,Red
+LLL121,Subaru Outback,Blue
+MMM232,Volkswagen Golf,Black
+NNN343,Toyota RAV4,Silver
+OOO454,Honda CR-V,Gray
+PPP565,Ford Explorer,White
+QQQ676,BMW 3 Series,Red
+RRR787,Mercedes E200,Blue
+SSS898,Audi A6,Black
+TTT909,Nissan Rogue,Green
+UUU010,Hyundai Santa Fe,Orange
+VVV120,Kia Telluride,Silver
+WWW231,Chevrolet Tahoe,Gray
+XXX342,Toyota Highlander,White
+YYY453,Honda Pilot,Red
+ZZZ564,Ford Edge,Blue
+AAA675,BMW X3,Black
+BBB786,Mercedes GLC,Silver
+CCC897,Audi Q5,White
+DDD908,Nissan Pathfinder,Gray
+EEE019,Hyundai Palisade,Green
+FFF130,Kia Sorento,Yellow
+GGG241,Mazda 6,Red
+HHH352,Subaru Forester,Blue
+III463,Volkswagen Passat,Black
+JJJ574,Toyota Land Cruiser,Silver
+KKK685,Honda HR-V,Gray
+LLL796,Ford Escape,White
+MMM807,BMW 5 Series,Red
+NNN918,Mercedes S500,Black
+OOO029,Audi A8,Blue
