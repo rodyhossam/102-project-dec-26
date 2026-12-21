@@ -18,7 +18,7 @@ ACCENT_BLUE_HOVER = "#74c7ec"
 ACCENT_GREEN = "#a6e3a1"
 ACCENT_RED = "#f38ba8"
 
-CARS_PATH = "C:\\Users\\rodyh\\Desktop\\102project\\cars.txt"
+CARS_PATH = "C:\\Users\\yoyo8\\Downloads"
 GOVERNMENTS = [
     "Cairo", "Giza", "Alexandria", "Dakahlia", "Red Sea",
     "Beheira", "Fayoum", "Gharbia", "Ismailia",
@@ -35,7 +35,7 @@ def _read_cars_rows():
             for line in file:
                 if not line.strip():
                     continue
-                parts = [p.strip() for p in line.split(",")]
+                parts = [p.strip() for p in line.split(",")]#strip removes white spaces, split after every comma 
                 plate = parts[0].upper().replace(" ", "").replace("-", "") if len(parts) > 0 else ""
                 model = parts[1] if len(parts) > 1 and parts[1] else "Unknown"
                 color = parts[2] if len(parts) > 2 and parts[2] else "Unknown"
