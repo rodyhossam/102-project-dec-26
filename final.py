@@ -1,4 +1,4 @@
-
+from email.policy import default
 import tkinter
 from tkinter import messagebox
 from tkinter import ttk
@@ -51,19 +51,19 @@ def _read_cars_rows():
 def _write_cars_rows(rows):
     with open(CARS_PATH, "w", encoding="utf-8") as file:
         for r in rows:
-            clean = [str(x).replace(",", " ").strip() for x in r[:5]]
+            clean = [str(x).replace(",", " ").strip() for x in r[:5]] #takes up the first 5 items of row r, 
+            #converts each into a string, replaces any commas with a space, and strips extra spaces.
             while len(clean) < 5:
                 clean.append("")
-            file.write(",".join(clean) + "\n")
-            
+            file.write(",".join(clean) + "\n")# joins the 5 items with commas and adds a newline at the end so each car sits on its own line.
 def open_admin():
     admin_window = tkinter.Toplevel(window)
     admin_window.title("Admin Login")
     admin_window.geometry("600x500")
-    admin_window.configure(bg=BG_MAIN)
+    admin_window.configure(bg=BG_MAIN)# add properties to the window
 
     card = tkinter.Frame(admin_window, bg=BG_CARD, padx=35, pady=30, relief="ridge", bd=2)
-    card.pack(expand=True)
+    card.pack(expand=True) # ".pack()" adds a widget to the window and expand=true makes it in the middle 
 
     tkinter.Label(card, text="Hello admin!", font=("Arial", 28, "bold"), bg=BG_CARD, fg=FG_TEXT).pack(pady=30)
     tkinter.Label(card, text="Username", font=("Arial", 14, "bold"), bg=BG_CARD, fg=FG_TEXT).pack(pady=(10, 3))
@@ -123,13 +123,13 @@ def open_admin():
             tree.pack(fill="both", expand=True, padx=16, pady=8)
 
             def refresh_tree():
-                tree.delete(*tree.get_children())
+                tree.delete(*tree.get_children())#deletes all the rows from the tree 
                 for row in _read_cars_rows():
-                    tree.insert("", "end", values=tuple(row))
+                    tree.insert("", "end", values=tuple(row))# adds the rows again
 
             def save_tree():
                 rows = [list(tree.item(i, "values")) for i in tree.get_children()]
-                _write_cars_rows(rows)
+                _write_cars_rows(rows)# looks for the value in the tree by looping over the id
 
             def on_select(event=None):
                 sel = tree.selection()
